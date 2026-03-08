@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Package Instantly | SwiftShip</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-pattern"></div>
+
+  <header class="header">
+    <a href="/" class="logo">
+      <span class="logo-icon">📦</span>
+      <span class="logo-text">SwiftShip</span>
+    </a>
+    <nav class="nav">
+      <a href="#track">Track</a>
+      <a href="#services">Services</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h1 class="headline">Track Your Package Instantly.</h1>
+      
+      <div class="search-container">
+        <form class="search-form" id="tracking-form">
+          <div class="search-bar">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.35-4.35"/>
+            </svg>
+            <input 
+              type="text" 
+              id="tracking-input" 
+              placeholder="Enter your tracking number" 
+              autocomplete="off"
+              required
+            >
+            <button type="submit" class="track-btn" aria-label="Track package">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+        <div class="drone-illustration">
+          <svg class="drone" viewBox="0 0 120 80" fill="none">
+            <g class="drone-body">
+              <ellipse cx="60" cy="35" rx="25" ry="12" fill="#e8eef2" stroke="#c5d0da" stroke-width="1"/>
+              <circle cx="35" cy="25" r="8" fill="#dde4e9" stroke="#c5d0da"/>
+              <circle cx="85" cy="25" r="8" fill="#dde4e9" stroke="#c5d0da"/>
+              <circle cx="35" cy="45" r="8" fill="#dde4e9" stroke="#c5d0da"/>
+              <circle cx="85" cy="45" r="8" fill="#dde4e9" stroke="#c5d0da"/>
+              <path d="M35 25 L60 35 L85 25" stroke="#c5d0da" stroke-width="1" fill="none"/>
+              <path d="M35 45 L60 35 L85 45" stroke="#c5d0da" stroke-width="1" fill="none"/>
+            </g>
+            <g class="package">
+              <rect x="45" y="48" width="30" height="22" rx="2" fill="#c4a77d" stroke="#a68b5e"/>
+              <line x1="45" y1="59" x2="75" y2="59" stroke="#a68b5e" stroke-width="0.5"/>
+            </g>
+            <g class="motion-lines">
+              <line x1="15" y1="35" x2="35" y2="35" stroke="#7eb8da" stroke-width="2" opacity="0.6"/>
+              <line x1="18" y1="42" x2="38" y2="42" stroke="#7eb8da" stroke-width="1.5" opacity="0.5"/>
+              <line x1="20" y1="50" x2="40" y2="50" stroke="#7eb8da" stroke-width="1" opacity="0.4"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <p class="subtext">Enter your tracking number above to see real-time delivery status</p>
+    </section>
+
+    <section class="results-section" id="results-section">
+      <div class="results-container hidden" id="results-container">
+        <!-- Results populated by JavaScript -->
+      </div>
+    </section>
+
+    <section class="demo-hint">
+      <p>Try demo tracking numbers: <code>1Z999AA10123456784</code>, <code>9405511899223197845123</code>, <code>SWIFT-2024-001</code></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 SwiftShip. Package tracking made simple.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
